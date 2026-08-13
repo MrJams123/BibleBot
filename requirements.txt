@@ -1,0 +1,3 @@
+aiohttp
+discord.py
+python-telegram-bot[job-queue]
